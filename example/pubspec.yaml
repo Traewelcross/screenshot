@@ -23,6 +23,7 @@ dependencies:
   # image_gallery_saver: ^1.1.0
   # share_plus: ^7.0.0
 
+  material_ui: any
 dev_dependencies:
   flutter_test:
     sdk: flutter
